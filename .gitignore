@@ -1,0 +1,30 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+*.tfplan
+tfplan
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraformrc
+terraform.rc
+
+# Secrets
+*.pem
+*.key
+gcp_lfs259
+id_*
+!*.pub
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# Terraform variable values
+*.auto.tfvars
+*.tfvars

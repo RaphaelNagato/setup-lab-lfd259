@@ -1,0 +1,14 @@
+#!/bin/bash
+set -euxo pipefail
+
+hostnamectl set-hostname ${hostname}
+
+# Swap off, now and persistently
+swapoff -a
+sed -i '/\sswap\s/ s/^/#/' /etc/fstab
+
+# Disable AppArmor (SELinux is not used on Ubuntu)
+systemctl disable --now apparmor || true
+
+# No firewall
+systemctl disable --now ufw || true
