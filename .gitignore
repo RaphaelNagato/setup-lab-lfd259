@@ -28,3 +28,6 @@ id_*
 # Terraform variable values
 *.auto.tfvars
 *.tfvars
+
+# Any file or folder with lfd259 in its name (any case)
+*[lL][fF][dD]259*
